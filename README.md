@@ -1,12 +1,12 @@
-## Vehicle color and type recognition  
+## VEHICLE COLOR AND TYPE RECOGNIZTION  
 ---
 ### WHAT TO DO?  
 This code is used to train a multi-classification neural network for vehicle type and color recognition using the VeRi dataset.
 
 ### HOW TO DO?
 - NETWORK: The feature extraction layer using MobileNet v2, has two classifier heads for type and color classification.
-- DATASET: Open source dataset: VeRi, download url: https://www.kaggle.com/datasets/abhyudaya12/veri-vehicle-re-identification-dataset
-  - TRAIN:  
+- DATASET: Open source dataset: VeRi, download url: https://www.kaggle.com/datasets/abhyudaya12/veri-vehicle-re-identification-dataset  
+- TRAIN:  
       1. Environment: It is best to create a new conda environment.
     ```markdown
     python3.8
