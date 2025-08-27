@@ -10,6 +10,7 @@ from dataset import VeRiDataset, Attributes, mean, std
 from model import MultiOutputModel
 from sklearn.metrics import confusion_matrix, ConfusionMatrixDisplay, balanced_accuracy_score
 from torch.utils.data import DataLoader
+import cv2
 
 
 # 加载保存的模型参数
@@ -18,6 +19,7 @@ def checkpoint_load(model, name):
     model.load_state_dict(torch.load(name, map_location="cpu"))
     epoch = int(os.path.splitext(os.path.basename(name))[0].split("-")[1])
     return epoch
+
 
 
 # 验证模型

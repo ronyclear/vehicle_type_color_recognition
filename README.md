@@ -21,10 +21,13 @@ This code is used to train a multi-classification neural network for vehicle typ
 ### RESULT  
 HIGH ACCURACY AND LOW TIME USED.
 ~~~
-Accuray: 
-color: 0.9032, type: 0.8277
+50 epoch Accuray: 
+color: 0.9532, type: 0.9277
 
 ~~~
+<img src="./image/image.png" alt="示例图片" width="600"/>   
+
+
 ### REFERENCE
 - Xinchen Liu, Wu Liu, Tao Mei, Huadong Ma: PROVID: Progressive and Multimodal Vehicle Reidentification for Large-Scale Urban Surveillance. IEEE Trans. Multimedia 20(3): 645-658 (2018)
 - Xinchen Liu, Wu Liu, Tao Mei, Huadong Ma: A Deep Learning-Based Approach to Progressive Vehicle Re-identification for Urban Surveillance. ECCV (2) 2016: 869-884
