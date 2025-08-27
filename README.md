@@ -6,18 +6,18 @@ This code is used to train a multi-classification neural network for vehicle typ
 ### HOW TO DO?
 - NETWORK: The feature extraction layer using MobileNet v2, has two classifier heads for type and color classification.
 - DATASET: Open source dataset: VeRi, download url: https://www.kaggle.com/datasets/abhyudaya12/veri-vehicle-re-identification-dataset  
-- TRAIN:  
-      1. Environment: It is best to create a new conda environment.
-    ```markdown
-    python3.8
-    torch  
-    torchvision
-    numpy
-    pillow
-    matplotlib
-    ```
-    2. Download dataset, unzip the tar, copy the  folder image_test and image_train to a new folder image(need to create at same directory).
-    3. Run the train.py.
+  - TRAIN:  
+     1. Environment: It is best to create a new conda environment.
+      ```markdown
+      python3.8
+      torch  
+      torchvision
+      numpy
+      pillow
+      matplotlib
+      ```
+      2. Download dataset, unzip the tar, copy the  folder image_test and image_train to a new folder image(need to create at same directory).
+      3. Run the train.py.
 ### RESULT  
 HIGH ACCURACY AND LOW TIME USED.
 ~~~
